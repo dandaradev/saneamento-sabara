@@ -17,7 +17,7 @@ requirements.txt                            bibliotecas necessárias
 ## Como executar
 
 ### Opção 1 — Google Colab (recomendado)
-1. Abra o [Google Colab](https://colab.research.google.com/) e use *Arquivo → Fazer upload de notebook* para enviar `notebooks/01_saneamento_sabara_reprodutivel.ipynb`, ou abra o arquivo pela aba *GitHub*.
+1. **[Abra o notebook direto no Google Colab](https://colab.research.google.com/github/dandaradev/saneamento-sabara/blob/main/notebooks/01_saneamento_sabara_reprodutivel.ipynb)**.
 2. Use *Ambiente de execução → Executar tudo*.
 3. Ao final, as tabelas e figuras ficam na pasta `resultados/`, e o Colab oferece o download de um `.zip` com tudo.
 
