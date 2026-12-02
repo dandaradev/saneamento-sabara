@@ -1,0 +1,11 @@
+# Versões mínimas compatíveis (o Google Colab já traz todas)
+pandas>=2.0
+numpy>=1.24
+geopandas>=0.14
+pyogrio>=0.7
+shapely>=2.0
+scipy>=1.10
+matplotlib>=3.9
+openpyxl>=3.1
+requests>=2.31
+jupyter>=1.0
