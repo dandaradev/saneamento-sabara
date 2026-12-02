@@ -1,7 +1,7 @@
 # Esgotamento sanitário em Sabará/MG: análise por setor censitário
 
 Trabalho final da disciplina de Ciência de Dados (IFMG – Campus Sabará).
-**Grupo:** Bruna G. Ribeiro, Dandara V. Pimenta e Lucas Magalhães.
+**Grupo:** Bruna G. Ribeiro, Dandara V. Pimenta e Lucas M. Silva.
 
 O notebook reproduz todas as tabelas, testes, figuras e números do artigo *"Inteligência de dados aplicada ao saneamento básico de Sabará/MG"* usando apenas dados públicos do Censo Demográfico 2022 (IBGE).
 
